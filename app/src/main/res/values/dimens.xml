@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="overscanMarginVertical">0px</dimen>
+    <dimen name="overscanMarginHorizontal">0px</dimen>
+    <dimen name="screen_subnavibar_height">46dp</dimen>
+    <dimen name="video_progress_narrow_height">34dp</dimen>
+    <dimen name="thumb_width">88dp</dimen>
+    <dimen name="thumb_height">66dp</dimen>
+
+
+</resources>
